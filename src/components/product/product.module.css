@@ -1,0 +1,17 @@
+.product {
+    text-align: center; padding: 0 18px 24px; border-radius: 24px;
+    background: #141414; border: 1px solid #262626;
+    opacity: 0; translate: 0 50px;
+    transition: opacity 0.7s, translate 0.7s, border-color 0.3s;
+}
+.visible { opacity: 1; translate: 0 0; }
+.product img {
+    display: block; width: min(100%, 240px); height: auto; aspect-ratio: 1; object-fit: contain;
+    margin: -50px auto 18px; filter: drop-shadow(0 16px 20px #000);
+    rotate: -90deg; transition: rotate 1s cubic-bezier(0.16, 1, 0.3, 1), scale 0.4s;
+}
+.visible img { rotate: 0deg; }
+.product:hover, .product:active { border-color: #fcc202; }
+.product:hover img, .product:active img { rotate: 45deg; scale: 1.08; }
+.product h3 { color: #fcc202; font-size: 25px; }
+.product p { color: #aaa; font-size: 14px; line-height: 1.9; }

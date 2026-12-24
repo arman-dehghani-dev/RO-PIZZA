@@ -1,0 +1,10 @@
+.menu { padding: clamp(64px, 9vw, 110px) max(16px, 6vw); }
+.heading { text-align: center; margin-bottom: 90px; }
+.heading h2 { font-size: clamp(32px, 4.5vw, 52px); color: #fcc202; }
+.heading p { color: #aaa; line-height: 2; }
+.products {
+    max-width: 1200px; margin: auto;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 80px 20px;
+}
+@media (max-width: 1000px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .products { grid-template-columns: minmax(0, 1fr); } }
