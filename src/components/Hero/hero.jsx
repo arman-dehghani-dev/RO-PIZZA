@@ -31,6 +31,7 @@ function Hero() {
     };
 
     return (
+
         <section className={styles.hero} id="home" onPointerMove={tilt}>
             <div className={styles.content}>
                 <h1 className={styles.title} aria-label={`${firstText} ${secondText}`}>
