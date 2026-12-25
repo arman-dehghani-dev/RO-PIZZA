@@ -8,12 +8,10 @@
     translate: 0 50px;
     transition: opacity 0.7s, translate 0.7s, border-color 0.3s;
 }
-
 .visible {
     opacity: 1;
     translate: 0 0;
 }
-
 .product img {
     display: block;
     width: min(100%, 240px);
@@ -25,22 +23,18 @@
     rotate: -90deg;
     transition: rotate 1s cubic-bezier(0.16, 1, 0.3, 1), scale 0.4s;
 }
-
 .visible img {
     rotate: 0deg;
 }
-
 .product:hover,
 .product:active {
     border-color: #fcc202;
 }
-
 .product:hover img,
 .product:active img {
     rotate: 45deg;
     scale: 1.08;
 }
-
 .product h3 {
     color: #fcc202;
     font-size: 25px;

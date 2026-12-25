@@ -33,6 +33,7 @@ function Hero() {
     return (
 
         <section className={styles.hero} id="home" onPointerMove={tilt}>
+
             <div className={styles.content}>
                 <h1 className={styles.title} aria-label={`${firstText} ${secondText}`}>
                     <span aria-hidden="true">
@@ -54,6 +55,7 @@ function Hero() {
                 <span>SCROLL TO EXPLORE</span>
                 <span className={styles.scrollLine} />
             </a>
+            
         </section>
     );
 }
